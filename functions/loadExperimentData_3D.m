@@ -75,28 +75,28 @@ function params = loadExperimentData_3D(arrangement,  SSLmethod)
                                  1.25,-1.20, 0.00];
         params.numObservations = 4; % defualt:4
     elseif arrangement == "V" 
-        params.srcGroundTruth = [1.25, -1.20,  0.00;
+        params.srcGroundTruth = [0.00,  1.05,  0.77;
+                                 1.25, -1.20,  0.00;
                                  2.50,  0.44,  0.69; 
                                  5.00, -1.20,  0.00; 
-                                -2.21,  3.14,  0.00;
                                  8.67,  1.20,  0.00; 
-                                 6.25,  3.24,  0.77; 
+                                 6.25,  3.24,  0.77;
                                  5.00,  4.80,  0.00; 
                                  2.50,  3.85,  0.68;
                                  0.00,  4.80,  0.00;
-                                 0.00,  1.05,  0.77];
+                                -2.21,  3.14,  0.00];
         params.numObservations = 3; % defualt:3 
     elseif arrangement == "VI" 
-        params.srcGroundTruth = [1.25, -1.20, 0.00;
+        params.srcGroundTruth = [0.00,  1.04, 0.77;
+                                 1.25, -1.20, 0.00;
                                  2.50,  0.44, 0.68;
+                                 2.50, -1.22, 0.68; 
+                                 3.75,  0.60, 0.00;
                                  5.00, -1.20, 0.00;
                                  6.25,  1.20, 0.00;
-                                 7.50,  1.20, 0.00; 
-                                 7.50, -1.20, 0.00;
-                                 2.50, -1.22, 0.68; 
                                  6.25, -1.23, 0.68;
-                                 3.75,  0.60, 0.00;
-                                 0.00,  1.04, 0.77];
+                                 7.50,  1.20, 0.00; 
+                                 7.50, -1.20, 0.00];
         params.numObservations = 4; % defualt:4
     else
         error('Invalid arrangement specified.');
